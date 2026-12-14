@@ -1,13 +1,18 @@
-
 <div align="center">
 
-![CometAPI Icon](https://raw.githubusercontent.com/cometapi-dev/.github/refs/heads/main/assets/cometapi_logo.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/cometapi_icon.png">
+  <img src="../assets/cometapi_logo.png" height="68" alt="CometAPI">
+</picture>
 
+**One API for 500+ AI models**
 
-**All AI Models in One API - 500+ AI Models**
+**English** · **[Русский](./README.ru.md)** · [한국어](./README.ko.md) · [Français](./README.fr.md) · [繁體中文](./README.zh-TW.md) · [Español](./README.es.md) · [Deutsch](./README.de.md) · [日本語](./README.ja.md)<br>
+[Italiano](./README.it.md) · [Português](./README.pt.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md) · [Tiếng Việt](./README.vi.md) · [Polski](./README.pl.md) · [العربية](./README.ar.md) · [ไทย](./README.th.md)
+
+[Quickstart](https://apidoc.cometapi.com/overview/quick-start) · [Models](https://www.cometapi.com/models/) · [Pricing](https://www.cometapi.com/pricing/) &nbsp; **[Быстрый старт на русском →](https://apidoc.cometapi.com/ru/overview/quick-start)**
 
 [![Website](https://img.shields.io/badge/Website-cometapi.com-blue)](https://www.cometapi.com/?utm_source=github&utm_medium=readme&utm_campaign=badge)
-
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white)](https://discord.com/invite/HMpuV6FCrG)
 [![Twitter](https://img.shields.io/badge/Twitter-Follow%20Us-1da1f2?logo=x&logoColor=white)](https://x.com/cometapi2025)
 [![GitHub](https://img.shields.io/badge/GitHub-CometAPI-333?logo=github&logoColor=white)](https://github.com/cometapi-dev)
@@ -31,7 +36,7 @@ CometAPI is a comprehensive AI platform that provides unified access to over **5
 ### **🤖 Comprehensive Model Coverage**
 - **LLM Providers**: OpenAI, Anthropic, Google, Grok, Deepseek, Alibaba, Zhipu, and many more
 - **Image Generation**: DALL-E, Midjourney, Stable Diffusion
-- **Video Creation**: Sora, Suno, Veo, Kling
+- **Video Creation**: Sora, Veo, Kling
 - **Audio & Music**: Suno Music API, voice synthesis models
 - **Specialized Models**: Coding assistants, translation services, OCR
 
